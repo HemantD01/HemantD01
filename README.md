@@ -4,31 +4,35 @@
 
 ### Cybersecurity Expert • IoT Builder
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Building+real-world+software+products;Learning+Java+%7C+Spring+Boot+%7C+AWS;Passionate+about+Backend+%2B+IoT+Systems" />
-
-</div>
-
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Hunting+Vulnerabilities+%26+Securing+Systems;Learning+Kali+Linux+%7C+Burp+Suite+%7C+Networking;Exploring+Ethical+Hacking+%26+Cybersecurity" />
 
 ## 🚀 About Me
 
 ```java
 class Hemant {
-    
-    String role = "Aspiring Cybersecurity Engineer";
-    
-    String[] currentlyLearning = {
-        "Java", "Kali Linux", "Ethical Hacking", "BurpSuite"
-    };
-    
-    String[] interests = {
-        "Packet Analysis", "Blue Teaming", "IoT Systems", "AI Products"
-    };
-    
-    String motto = "Build things that matter.";
-}
-  
 
+    String role = "Aspiring Cybersecurity Engineer";
+
+    String[] currentlyLearning = {
+        "Kali Linux",
+        "Ethical Hacking",
+        "Burp Suite",
+        "Network Security"
+    };
+
+    String[] interests = {
+        "Vulnerability Assessment",
+        "Penetration Testing",
+        "Web Application Security",
+        "Packet Analysis",
+        "Blue Teaming"
+    };
+
+    String currentMission =
+        "Find vulnerabilities, understand how they work, and make systems more secure.";
+
+    String motto = "Think like an attacker. Defend like an engineer.";
+}
 ```
 
 ---
