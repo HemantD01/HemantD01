@@ -46,7 +46,7 @@ class Hemant {
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,aws,cpp,python,nodejs,react,mysql,firebase,git,github,linux,docker,vscode"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,python,nodejs,react,mysql,firebase,git,github,linux,vscode"/>
 
 </p>
 
